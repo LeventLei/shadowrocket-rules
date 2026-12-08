@@ -1,0 +1,60 @@
+# NAME: High-Traffic Media & Large Downloads
+# Format: Shadowrocket RULE-SET
+# Purpose: Offload bandwidth-heavy video, image CDN, and package/binary downloads
+#          away from DMIT (1 TB cap) and HK-01 (500 GB cap) to 📺流媒体与大流量.
+# Must be placed AFTER AI / residential-IP rules (anthropic, google-ai, openai, paypal, x)
+# and BEFORE broad Google / general proxy rules.
+# Snapshot: 2026-12-08; maintained manually.
+
+# YouTube & Google Video
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,yt.be
+DOMAIN-SUFFIX,ytimg.com
+DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,youtubei.googleapis.com
+DOMAIN-KEYWORD,youtube
+
+# Netflix / Streaming Media
+DOMAIN-SUFFIX,netflix.com
+DOMAIN-SUFFIX,netflix.net
+DOMAIN-SUFFIX,nflxvideo.net
+DOMAIN-SUFFIX,nflximg.net
+DOMAIN-SUFFIX,nflximg.com
+DOMAIN-SUFFIX,nflxso.net
+DOMAIN-SUFFIX,nflxext.com
+DOMAIN-SUFFIX,twitch.tv
+DOMAIN-SUFFIX,ttvnw.net
+DOMAIN-SUFFIX,jtvnw.net
+DOMAIN-SUFFIX,vimeo.com
+DOMAIN-SUFFIX,vimeocdn.com
+DOMAIN-SUFFIX,disneyplus.com
+DOMAIN-SUFFIX,disney-plus.net
+DOMAIN-SUFFIX,dssott.com
+DOMAIN-SUFFIX,bamgrid.com
+DOMAIN-SUFFIX,soundcloud.com
+DOMAIN-SUFFIX,sndcdn.com
+
+# X (Twitter) & Social Media Static/Video CDNs (split from x.list)
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,twimg.co
+DOMAIN-SUFFIX,twimg.org
+DOMAIN-SUFFIX,twvid.com
+DOMAIN-SUFFIX,cdninstagram.com
+DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,pximg.net
+
+# Large Binary / Container / Software Update CDNs
+DOMAIN-SUFFIX,gvt1.com
+DOMAIN-SUFFIX,gvt2.com
+DOMAIN-SUFFIX,gvt3.com
+DOMAIN,dl.google.com
+DOMAIN,release-assets.githubusercontent.com
+DOMAIN,objects.githubusercontent.com
+DOMAIN,codeload.github.com
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN,pkg-containers.githubusercontent.com
+DOMAIN-SUFFIX,docker.io
+DOMAIN,production.cloudflare.docker.com
+DOMAIN-SUFFIX,appstorrent.ru
