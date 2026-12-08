@@ -19,6 +19,20 @@ DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
 DOMAIN-SUFFIX,clau.de
 DOMAIN-SUFFIX,claude.dev
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claude.site
+DOMAIN-SUFFIX,claude.new
+DOMAIN-SUFFIX,claudeacademy.com
+DOMAIN-SUFFIX,antspace.dev
+DOMAIN-SUFFIX,claudepages.dev
+DOMAIN-SUFFIX,claudestudio.com
+
+# Auth, Captcha & Identity Verification (prevent cross-region split with HK-01)
+DOMAIN,anthropic.auth0.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN-SUFFIX,hcaptcha.com
+DOMAIN-SUFFIX,withpersona.com
+DOMAIN-SUFFIX,yoti.com
 
 # MCP & Ecosystem
 DOMAIN-SUFFIX,modelcontextprotocol.io
