@@ -1,0 +1,20 @@
+# NAME: Antigravity
+# Format: Shadowrocket RULE-SET
+# Source: inline rules from Shadowrocket configs (Mac mini, MacBook Pro)
+# Policy is supplied by the parent configuration.
+# Snapshot: 2026-12-30; maintained manually.
+# TOTAL: 13
+
+DOMAIN-KEYWORD,antigravity
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN-SUFFIX,antigravity-unleash.goog
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,cloudaicompanion.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,aida.googleapis.com
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,accounts.google.com
+DOMAIN,www.googleapis.com
+DOMAIN,lh3.googleusercontent.com
